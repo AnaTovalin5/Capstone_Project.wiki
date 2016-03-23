@@ -6,5 +6,6 @@ For my capstone project I will be making glasses that will help a user identify 
 
 # Parts Needed
 1. [Triple Axis Sensor on Amazon](http://www.amazon.com/Adafruit-Triple-axis-Accelerometer-Magnetometer-Compass/dp/B00JHJSGF6/ref=sr_1_1?ie=UTF8&qid=1458759441&sr=8-1&keywords=Triple-axis+Accelerometer%2BMagnetometer+%28Compass%29+Board+-+LSM303)
+
  -[Triple Axis Sensor on Adafruit](https://learn.adafruit.com/adafruit-hmc5883l-breakout-triple-axis-magnetometer-compass-sensor/overview)
 2. [LCD Screen on Adafruit](https://learn.adafruit.com/adafruit-1-44-color-tft-with-micro-sd-socket/wiring-and-test)
