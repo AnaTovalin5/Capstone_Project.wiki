@@ -9,3 +9,5 @@ For my capstone project I will be making glasses that will help a user identify 
 
  -[Triple Axis Sensor on Adafruit](https://learn.adafruit.com/adafruit-hmc5883l-breakout-triple-axis-magnetometer-compass-sensor/overview)
 2. [LCD Screen on Adafruit](https://learn.adafruit.com/adafruit-1-44-color-tft-with-micro-sd-socket/wiring-and-test)
+3. [Little Mirror](http://www.amazon.com/gp/product/B004HGODQU/ref=pd_lpo_sbs_dp_ss_2?pf_rd_p=1944687642&pf_rd_s=lpo-top-stripe-1&pf_rd_t=201&pf_rd_i=B0028BVL2A&pf_rd_m=ATVPDKIKX0DER&pf_rd_r=0Z8G32604BC1BS09QXY4)
+4. Clear acrylic
